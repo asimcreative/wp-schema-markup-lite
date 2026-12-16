@@ -1,0 +1,72 @@
+=== WP Schema Markup Lite ===
+Contributors: asimcreative
+Tags: schema, json-ld, structured data, local business, faq
+Requires at least: 6.6
+Tested up to: 7.2
+Requires PHP: 7.4
+Stable tag: 1.0.0
+License: GPLv2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+
+Lightweight JSON-LD schema markup: Organization or LocalBusiness with Pakistani address fields, WebSite search, Article, breadcrumbs, FAQ block, Product.
+
+== Description ==
+
+WP Schema Markup Lite adds valid JSON-LD structured data to every page as one connected graph, so search engines understand who runs the site, what each page is and how it fits into the site. No page builder, no external requests, no upsells.
+
+= Features =
+
+* **Organization or LocalBusiness**: 24 types including Store, Restaurant, ProfessionalService, MedicalClinic and Hotel, with logo, telephone, email and social profiles.
+* **Pakistani address fields**: city picker grouped by province, automatic province, five-digit postal code check, country PK by default. Works for any other country too.
+* **Local business details**: map coordinates, opening hours written naturally ("Mon-Fri 09:00-18:00", "Sat 10am-4pm", "Daily 24h"), price range, currencies (PKR by default) and payment methods such as JazzCash and Easypaisa.
+* **WebSite with SearchAction** for the sitelinks search box.
+* **Article / BlogPosting** with headline, ISO 8601 dates, author, image, word count, category and tags.
+* **BreadcrumbList** for posts, pages, products, archives and search results.
+* **FAQ (Schema) block**: an accessible accordion that also adds FAQPage markup. No build step.
+* **WooCommerce Product**: price in the store currency, availability, SKU, brand, images and ratings. Optionally replaces WooCommerce's own Product markup. HPOS compatible.
+* **Safe output**: content cannot break out of the script element.
+* **Per-post switch** to turn the markup off on a single page.
+* **Homepage preview** on the settings screen with links to Google's Rich Results Test.
+
+= For developers =
+
+Filters: `wpsml_settings`, `wpsml_enabled`, `wpsml_context`, `wpsml_breadcrumb_trail`, `wpsml_search_url`, `wpsml_node_{key}`, `wpsml_product_data`, `wpsml_graph`. See the README on GitHub for examples.
+
+= Privacy =
+
+No external requests, no tracking, no cookies.
+
+== Installation ==
+
+1. Upload the `wp-schema-markup-lite` folder to `/wp-content/plugins/`, or install the zip via Plugins > Add New > Upload Plugin.
+2. Activate the plugin. Basic markup starts right away using your site title and logo.
+3. Go to Settings > Schema Markup, choose your organization type and fill in your details.
+4. Add the FAQ (Schema) block wherever you answer common questions.
+
+== Frequently Asked Questions ==
+
+= Will this give me rich results? =
+
+Valid markup makes pages eligible; Google decides what to show. FAQ rich results are now shown mainly for government and health sites, but the markup stays valid.
+
+= I already use an SEO plugin that prints schema. =
+
+Use one of the two schema outputs, not both.
+
+= WooCommerce already prints Product markup. =
+
+By default this plugin removes it and prints one connected Product node instead. You can turn that off.
+
+= How do I turn the markup off on one page? =
+
+Tick "No JSON-LD on this page" in the Schema markup box on the edit screen.
+
+== Changelog ==
+
+= 1.0.0 =
+* Initial release.
+
+== Upgrade Notice ==
+
+= 1.0.0 =
+Initial release.

@@ -38,7 +38,7 @@
         "test": "phpunit",
         "phpcs": "phpcs",
         "phpcbf": "phpcbf",
-        "validate": "php bin/validate-jsonld.php"
+        "validate-jsonld": "php bin/validate-jsonld.php"
     },
     "config": {
         "platform": {

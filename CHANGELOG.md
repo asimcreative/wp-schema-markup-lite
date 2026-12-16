@@ -1,0 +1,27 @@
+# Changelog
+
+All notable changes to this project are documented in this file.
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project follows [Semantic Versioning](https://semver.org/).
+
+## 1.0.0 - 2026-12-16
+
+### Added
+
+- One JSON-LD `@graph` per page with stable `@id` references between nodes.
+- Organization and 19 LocalBusiness types with logo, telephone, email and `sameAs` profiles.
+- PostalAddress with Pakistani provinces and territories, 36 cities, automatic province, five-digit postal code validation and `PK` as the default country.
+- Geo coordinates, opening hours parsed from plain lines, price range, currencies accepted (PKR by default) and payment methods for local businesses.
+- WebSite with a SearchAction, and WebPage / CollectionPage / SearchResultsPage / ProfilePage / ItemPage nodes.
+- Article, BlogPosting, NewsArticle and TechArticle with author Person, ISO 8601 dates, image, word count, section and keywords.
+- BreadcrumbList for posts, pages, products, custom post types, archives and search, honouring primary categories set in Yoast SEO or Rank Math.
+- FAQ (Schema) block from `block.json` with no build step, rendered as `<details>` / `<summary>`, feeding a FAQPage node.
+- WooCommerce Product with Offer or AggregateOffer, store currency, availability, SKU, GTIN, brand, images, sale end date and AggregateRating; optional removal of WooCommerce's own Product markup; HPOS compatibility declared.
+- Script-safe JSON encoding (`<`, `>` and `&` escaped).
+- Per-post switch to turn the markup off.
+- Settings screen with city and province pickers, validation notices and a homepage JSON-LD preview.
+- Filters: `wpsml_settings`, `wpsml_enabled`, `wpsml_context`, `wpsml_breadcrumb_trail`, `wpsml_search_url`, `wpsml_node_{key}`, `wpsml_product_data`, `wpsml_graph`.
+- `bin/validate-jsonld.php` to check JSON-LD in saved pages or JSON files.
+- Uninstall cleanup for single sites and multisite.
+- PHPUnit tests that validate every node type against rich results requirements.
+
+[1.0.0]: https://github.com/asimcreative/wp-schema-markup-lite/releases/tag/v1.0.0
