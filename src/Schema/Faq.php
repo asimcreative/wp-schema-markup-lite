@@ -29,8 +29,8 @@ final class Faq {
 	 * Build the node.
 	 *
 	 * @param array<int, array{question?: string, answer?: string}> $pairs    Questions and answers.
-	 * @param string                                                 $page_url Page URL.
-	 * @param string                                                 $webpage_id Optional WebPage @id for isPartOf.
+	 * @param string                                                $page_url Page URL.
+	 * @param string                                                $webpage_id Optional WebPage @id for isPartOf.
 	 * @return array<string, mixed>|null Null without at least one complete pair.
 	 */
 	public static function build( array $pairs, $page_url, $webpage_id = '' ) {

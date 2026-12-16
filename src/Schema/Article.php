@@ -69,7 +69,7 @@ final class Article {
 			'datePublished' => $published,
 		);
 
-		$modified = isset( $post['date_modified'] ) ? Dates::iso8601( $post['date_modified'], $timezone ) : '';
+		$modified             = isset( $post['date_modified'] ) ? Dates::iso8601( $post['date_modified'], $timezone ) : '';
 		$node['dateModified'] = '' !== $modified && $modified >= $published ? $modified : $published;
 		$node['author']       = Ids::ref( $person['@id'] );
 

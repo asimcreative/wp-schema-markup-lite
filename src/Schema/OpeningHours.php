@@ -151,11 +151,9 @@ final class OpeningHours {
 				return array();
 			}
 			// Walk forward, wrapping from Sunday to Monday.
-			for ( $i = $from; ; $i = ( $i + 1 ) % 7 ) {
-				$selected[ $i ] = true;
-				if ( $i === $to ) {
-					break;
-				}
+			$span = ( $to - $from + 7 ) % 7;
+			for ( $step = 0; $step <= $span; $step++ ) {
+				$selected[ ( $from + $step ) % 7 ] = true;
 			}
 		}
 

@@ -168,8 +168,8 @@ final class Address {
 			$country = 'PK';
 		}
 
-		$street = isset( $fields['street'] ) ? Text::plain( $fields['street'], 200 ) : '';
-		$city   = self::city_name(
+		$street     = isset( $fields['street'] ) ? Text::plain( $fields['street'], 200 ) : '';
+		$city       = self::city_name(
 			isset( $fields['city'] ) ? (string) $fields['city'] : '',
 			isset( $fields['city_other'] ) ? (string) $fields['city_other'] : ''
 		);

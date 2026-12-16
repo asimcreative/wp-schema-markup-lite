@@ -120,7 +120,7 @@ final class Context {
 				);
 			}
 		} elseif ( is_search() ) {
-			$title           = sprintf(
+			$title = sprintf(
 				/* translators: %s: search query. */
 				__( 'Search results for "%s"', 'wp-schema-markup-lite' ),
 				get_search_query( false )
