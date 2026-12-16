@@ -8,6 +8,7 @@
 namespace AsimSaleem\SchemaMarkupLite;
 
 use AsimSaleem\SchemaMarkupLite\Admin\PostMeta;
+use AsimSaleem\SchemaMarkupLite\Blocks\FaqBlock;
 
 defined( 'ABSPATH' ) || exit;
 
@@ -38,6 +39,7 @@ final class Plugin {
 
 		( new Output() )->register();
 		( new PostMeta() )->register();
+		( new FaqBlock() )->register();
 	}
 
 	/**

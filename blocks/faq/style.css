@@ -1,0 +1,69 @@
+/* FAQ (Schema) block: front end and editor. Inherits the theme's colours and fonts. */
+.wpsml-faq {
+	display: grid;
+	gap: 0.75em;
+}
+
+.wpsml-faq__item {
+	border: 1px solid currentColor;
+	border-color: color-mix(in srgb, currentColor 20%, transparent);
+	border-radius: 6px;
+	padding: 0;
+}
+
+.wpsml-faq__question {
+	cursor: pointer;
+	font-weight: 600;
+	list-style-position: inside;
+	margin: 0;
+	padding: 0.85em 1em;
+}
+
+.wpsml-faq__question:focus-visible {
+	outline: 2px solid currentColor;
+	outline-offset: 2px;
+}
+
+.wpsml-faq__answer {
+	padding: 0 1em 0.85em;
+}
+
+.wpsml-faq__answer > :first-child {
+	margin-top: 0;
+}
+
+.wpsml-faq__answer > :last-child {
+	margin-bottom: 0;
+}
+
+/* Editor only. */
+.wpsml-faq--editor .wpsml-faq__item {
+	padding: 0.5em 0.75em;
+}
+
+.wpsml-faq--editor .wpsml-faq__question,
+.wpsml-faq--editor .wpsml-faq__answer {
+	padding: 0.25em 0;
+}
+
+.wpsml-faq__actions {
+	display: flex;
+	gap: 0.25em;
+	justify-content: flex-end;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+	.wpsml-faq__item[open] .wpsml-faq__answer {
+		animation: wpsml-faq-in 0.15s ease-out;
+	}
+}
+
+@keyframes wpsml-faq-in {
+	from {
+		opacity: 0;
+	}
+
+	to {
+		opacity: 1;
+	}
+}

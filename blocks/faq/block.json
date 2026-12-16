@@ -1,0 +1,58 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/block.json",
+    "apiVersion": 3,
+    "name": "wpsml/faq",
+    "version": "1.0.0",
+    "title": "FAQ (Schema)",
+    "category": "text",
+    "icon": "editor-help",
+    "description": "Questions and answers shown as an accessible accordion and added to the page's FAQPage schema.",
+    "keywords": [ "faq", "questions", "accordion", "schema", "json-ld" ],
+    "textdomain": "wp-schema-markup-lite",
+    "attributes": {
+        "items": {
+            "type": "array",
+            "default": []
+        },
+        "openFirst": {
+            "type": "boolean",
+            "default": false
+        },
+        "hideFromSchema": {
+            "type": "boolean",
+            "default": false
+        }
+    },
+    "supports": {
+        "html": false,
+        "anchor": true,
+        "align": [ "wide", "full" ],
+        "color": {
+            "background": true,
+            "text": true
+        },
+        "spacing": {
+            "margin": true,
+            "padding": true
+        },
+        "typography": {
+            "fontSize": true
+        }
+    },
+    "example": {
+        "attributes": {
+            "items": [
+                {
+                    "question": "Do you offer cash on delivery?",
+                    "answer": "Yes, cash on delivery is available in all major cities of Pakistan."
+                },
+                {
+                    "question": "How long does delivery take?",
+                    "answer": "Orders usually arrive in 2 to 4 working days."
+                }
+            ]
+        }
+    },
+    "editorScript": "file:./editor.js",
+    "style": "file:./style.css"
+}
