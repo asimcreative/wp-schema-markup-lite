@@ -1,0 +1,172 @@
+{
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": "Restaurant",
+            "@id": "https://example.com/#organization",
+            "name": "Example Biryani House",
+            "url": "https://example.com/",
+            "logo": {
+                "@type": "ImageObject",
+                "@id": "https://example.com/#logo",
+                "url": "https://example.com/wp-content/uploads/logo.png",
+                "contentUrl": "https://example.com/wp-content/uploads/logo.png",
+                "width": 512,
+                "height": 512,
+                "caption": "Example Biryani House"
+            },
+            "image": {
+                "@id": "https://example.com/#logo"
+            },
+            "telephone": "+92 300 0000000",
+            "sameAs": [
+                "https://www.facebook.com/example",
+                "https://www.instagram.com/example"
+            ],
+            "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "Shop 4, Tariq Road",
+                "addressLocality": "Karachi",
+                "addressRegion": "Sindh",
+                "postalCode": "75400",
+                "addressCountry": "PK"
+            },
+            "geo": {
+                "@type": "GeoCoordinates",
+                "latitude": 24.8728,
+                "longitude": 67.0598
+            },
+            "openingHoursSpecification": [
+                {
+                    "@type": "OpeningHoursSpecification",
+                    "dayOfWeek": [
+                        "Monday",
+                        "Tuesday",
+                        "Wednesday",
+                        "Thursday"
+                    ],
+                    "opens": "12:00",
+                    "closes": "23:00"
+                },
+                {
+                    "@type": "OpeningHoursSpecification",
+                    "dayOfWeek": [
+                        "Friday",
+                        "Saturday",
+                        "Sunday"
+                    ],
+                    "opens": "12:00",
+                    "closes": "01:00"
+                }
+            ],
+            "priceRange": "PKR 500 - 2000",
+            "currenciesAccepted": "PKR",
+            "paymentAccepted": "Cash, Card, JazzCash, Easypaisa"
+        },
+        {
+            "@type": "WebSite",
+            "@id": "https://example.com/#website",
+            "url": "https://example.com/",
+            "name": "Example Biryani House",
+            "publisher": {
+                "@id": "https://example.com/#organization"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+                {
+                    "@type": "SearchAction",
+                    "target": {
+                        "@type": "EntryPoint",
+                        "urlTemplate": "https://example.com/?s={search_term_string}"
+                    },
+                    "query-input": "required name=search_term_string"
+                }
+            ]
+        },
+        {
+            "@type": "WebPage",
+            "@id": "https://example.com/best-biryani-in-karachi/#webpage",
+            "url": "https://example.com/best-biryani-in-karachi/",
+            "name": "Where to find the best biryani in Karachi",
+            "isPartOf": {
+                "@id": "https://example.com/#website"
+            },
+            "breadcrumb": {
+                "@id": "https://example.com/best-biryani-in-karachi/#breadcrumb"
+            },
+            "inLanguage": "en-US"
+        },
+        {
+            "@type": "BreadcrumbList",
+            "@id": "https://example.com/best-biryani-in-karachi/#breadcrumb",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://example.com/"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Food guides",
+                    "item": "https://example.com/category/food-guides/"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "Where to find the best biryani in Karachi",
+                    "item": "https://example.com/best-biryani-in-karachi/"
+                }
+            ]
+        },
+        {
+            "@type": "BlogPosting",
+            "@id": "https://example.com/best-biryani-in-karachi/#article",
+            "headline": "Where to find the best biryani in Karachi",
+            "url": "https://example.com/best-biryani-in-karachi/",
+            "datePublished": "2026-12-01T10:00:00+05:00",
+            "dateModified": "2026-12-10T18:30:00+05:00",
+            "author": {
+                "@id": "https://example.com/#/schema/person/1"
+            },
+            "publisher": {
+                "@id": "https://example.com/#organization"
+            },
+            "mainEntityOfPage": {
+                "@id": "https://example.com/best-biryani-in-karachi/#webpage"
+            },
+            "description": "A short guide to our favourite plates.",
+            "image": [
+                "https://example.com/wp-content/uploads/biryani.jpg"
+            ],
+            "wordCount": 820,
+            "articleSection": "Food guides",
+            "inLanguage": "en-US"
+        },
+        {
+            "@type": "Person",
+            "@id": "https://example.com/#/schema/person/1",
+            "name": "Example Author",
+            "url": "https://example.com/author/example/"
+        },
+        {
+            "@type": "FAQPage",
+            "@id": "https://example.com/best-biryani-in-karachi/#faq",
+            "url": "https://example.com/best-biryani-in-karachi/",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": "Do you deliver?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Yes, across Karachi. \u003Cstrong\u003ECash on delivery\u003C/strong\u003E is available."
+                    }
+                }
+            ],
+            "isPartOf": {
+                "@id": "https://example.com/best-biryani-in-karachi/#webpage"
+            }
+        }
+    ]
+}
