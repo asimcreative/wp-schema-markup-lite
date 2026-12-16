@@ -8,6 +8,7 @@
 namespace AsimSaleem\SchemaMarkupLite;
 
 use AsimSaleem\SchemaMarkupLite\Admin\PostMeta;
+use AsimSaleem\SchemaMarkupLite\Admin\SettingsPage;
 use AsimSaleem\SchemaMarkupLite\Blocks\FaqBlock;
 
 defined( 'ABSPATH' ) || exit;
@@ -41,6 +42,10 @@ final class Plugin {
 		( new PostMeta() )->register();
 		( new FaqBlock() )->register();
 		( new WooCommerce() )->register();
+
+		if ( is_admin() ) {
+			( new SettingsPage() )->register();
+		}
 	}
 
 	/**
