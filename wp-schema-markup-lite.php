@@ -44,3 +44,5 @@ spl_autoload_register(
 		}
 	}
 );
+
+add_action( 'plugins_loaded', array( \AsimSaleem\SchemaMarkupLite\Plugin::class, 'boot' ) );
