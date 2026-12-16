@@ -40,6 +40,7 @@ final class Plugin {
 		( new Output() )->register();
 		( new PostMeta() )->register();
 		( new FaqBlock() )->register();
+		( new WooCommerce() )->register();
 	}
 
 	/**

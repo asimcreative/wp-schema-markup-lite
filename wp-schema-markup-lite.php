@@ -13,6 +13,8 @@
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain:       wp-schema-markup-lite
  * Domain Path:       /languages
+ * WC requires at least: 9.0
+ * WC tested up to:   10.4
  *
  * @package AsimSaleem\SchemaMarkupLite
  */
@@ -46,3 +48,16 @@ spl_autoload_register(
 );
 
 add_action( 'plugins_loaded', array( \AsimSaleem\SchemaMarkupLite\Plugin::class, 'boot' ) );
+
+/*
+ * Declare compatibility with WooCommerce High-Performance Order Storage.
+ * The plugin never reads or writes orders.
+ */
+add_action(
+	'before_woocommerce_init',
+	static function () {
+		if ( class_exists( \Automattic\WooCommerce\Utilities\FeaturesUtil::class ) ) {
+			\Automattic\WooCommerce\Utilities\FeaturesUtil::declare_compatibility( 'custom_order_tables', __FILE__, true );
+		}
+	}
+);
