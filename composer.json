@@ -1,0 +1,52 @@
+{
+    "name": "asimcreative/wp-schema-markup-lite",
+    "description": "Lightweight JSON-LD schema markup for WordPress: Organization or LocalBusiness with Pakistani address fields, WebSite search box, Article, BreadcrumbList, an FAQ block and WooCommerce Product basics.",
+    "type": "wordpress-plugin",
+    "license": "GPL-2.0-or-later",
+    "homepage": "https://github.com/asimcreative/wp-schema-markup-lite",
+    "keywords": [
+        "wordpress",
+        "wordpress-plugin",
+        "schema",
+        "json-ld",
+        "structured-data",
+        "seo",
+        "local-business",
+        "faq"
+    ],
+    "authors": [
+        {
+            "name": "Muhammad Asim Saleem",
+            "homepage": "https://www.asimsaleem.dev"
+        }
+    ],
+    "require": {
+        "php": ">=7.4"
+    },
+    "require-dev": {
+        "phpcompatibility/phpcompatibility-wp": "^2.1",
+        "phpunit/phpunit": "^9.6",
+        "wp-coding-standards/wpcs": "^3.1"
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "AsimSaleem\\SchemaMarkupLite\\": "src/",
+            "AsimSaleem\\SchemaMarkupLite\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit",
+        "phpcs": "phpcs",
+        "phpcbf": "phpcbf",
+        "validate": "php bin/validate-jsonld.php"
+    },
+    "config": {
+        "platform": {
+            "php": "7.4.33"
+        },
+        "sort-packages": true,
+        "allow-plugins": {
+            "dealerdirect/phpcodesniffer-composer-installer": true
+        }
+    }
+}
