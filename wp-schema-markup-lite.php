@@ -3,7 +3,7 @@
  * Plugin Name:       WP Schema Markup Lite
  * Plugin URI:        https://github.com/asimcreative/wp-schema-markup-lite
  * Description:       Lightweight JSON-LD schema markup: Organization or LocalBusiness with Pakistani address fields, WebSite with a sitelinks search box, Article / BlogPosting, BreadcrumbList, an FAQ block and WooCommerce Product basics, in one connected graph.
- * Version:           1.0.0
+ * Version:           1.0.1
  * Requires at least: 6.6
  * Tested up to:      7.2
  * Requires PHP:      7.4
@@ -25,7 +25,7 @@ if ( defined( 'WPSML_VERSION' ) ) {
 	return;
 }
 
-define( 'WPSML_VERSION', '1.0.0' );
+define( 'WPSML_VERSION', '1.0.1' );
 define( 'WPSML_FILE', __FILE__ );
 define( 'WPSML_DIR', __DIR__ . '/' );
 
