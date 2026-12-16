@@ -3,6 +3,16 @@
 All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project follows [Semantic Versioning](https://semver.org/).
 
+## 1.0.1 - 2026-12-16
+
+### Security
+
+- `bin/validate-jsonld.php` checked for the command line only after loading the validator. The check is now the first statement, so a web request to the file (for example on a site that cloned the repository into `wp-content/plugins`) stops before anything is loaded or printed. Release zips never contained `bin/`.
+
+### Added
+
+- Tests that the CLI check is the first statement and that the script prints nothing under `php-cgi`.
+
 ## 1.0.0 - 2026-12-16
 
 ### Added
@@ -24,4 +34,5 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - Uninstall cleanup for single sites and multisite.
 - PHPUnit tests that validate every node type against rich results requirements.
 
+[1.0.1]: https://github.com/asimcreative/wp-schema-markup-lite/releases/tag/v1.0.1
 [1.0.0]: https://github.com/asimcreative/wp-schema-markup-lite/releases/tag/v1.0.0

@@ -4,7 +4,7 @@ Tags: schema, json-ld, structured data, local business, faq
 Requires at least: 6.6
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -62,6 +62,9 @@ By default this plugin removes it and prints one connected Product node instead.
 Tick "No JSON-LD on this page" in the Schema markup box on the edit screen.
 
 == Changelog ==
+
+= 1.0.1 =
+* The bin/validate-jsonld.php developer tool now checks that it runs from the command line before it loads or prints anything.
 
 = 1.0.0 =
 * Initial release.
