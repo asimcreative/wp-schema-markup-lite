@@ -14,15 +14,17 @@
  * @package AsimSaleem\SchemaMarkupLite
  */
 
+// Command line only. This must stay the first statement: if the file is
+// requested through a web server, it stops before loading or printing anything.
+if ( 'cli' !== PHP_SAPI ) {
+	exit( 2 );
+}
+
 // phpcs:disable WordPress.WP.AlternativeFunctions, WordPress.Security.EscapeOutput
 
 require dirname( __DIR__ ) . '/tests/Support/SchemaValidator.php';
 
 use AsimSaleem\SchemaMarkupLite\Tests\Support\SchemaValidator;
-
-if ( PHP_SAPI !== 'cli' ) {
-	exit( 2 );
-}
 
 $source = isset( $argv[1] ) ? $argv[1] : '';
 if ( '' === $source || in_array( $source, array( '-h', '--help' ), true ) ) {
