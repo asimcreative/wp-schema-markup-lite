@@ -2,12 +2,7 @@
 
 Lightweight JSON-LD structured data for WordPress: Organization or LocalBusiness (with Pakistani address fields), WebSite with a sitelinks search box, Article / BlogPosting, BreadcrumbList, an FAQ block and WooCommerce Product, printed as one connected `@graph`. No page builder, no external requests, no upsells.
 
-[![CI](https://github.com/asimcreative/wp-schema-markup-lite/actions/workflows/ci.yml/badge.svg)](https://github.com/asimcreative/wp-schema-markup-lite/actions/workflows/ci.yml)
-[![License: GPL v2 or later](https://img.shields.io/badge/license-GPL--2.0--or--later-blue.svg)](LICENSE)
-[![PHP 7.4+](https://img.shields.io/badge/PHP-7.4%2B-777bb4.svg)](https://www.php.net/)
-[![WordPress 6.6+](https://img.shields.io/badge/WordPress-6.6%2B-21759b.svg)](https://wordpress.org/)
-[![WooCommerce HPOS compatible](https://img.shields.io/badge/WooCommerce-HPOS%20compatible-7f54b3.svg)](https://woocommerce.com/)
-[![Coding standard: WPCS](https://img.shields.io/badge/code%20style-WPCS-green.svg)](phpcs.xml.dist)
+[![CI](https://github.com/asimcreative/wp-schema-markup-lite/actions/workflows/ci.yml/badge.svg)](https://github.com/asimcreative/wp-schema-markup-lite/actions/workflows/ci.yml) [![License: GPL v2 or later](https://img.shields.io/badge/license-GPL--2.0--or--later-blue.svg)](LICENSE) [![PHP 7.4+](https://img.shields.io/badge/PHP-7.4%2B-777bb4.svg)](https://www.php.net/) [![WordPress 6.6+](https://img.shields.io/badge/WordPress-6.6%2B-21759b.svg)](https://wordpress.org/) [![WooCommerce HPOS compatible](https://img.shields.io/badge/WooCommerce-HPOS%20compatible-7f54b3.svg)](https://woocommerce.com/) [![Coding standard: WPCS](https://img.shields.io/badge/code%20style-WPCS-green.svg)](phpcs.xml.dist)
 
 Full SEO suites add schema as one feature among hundreds. If all you want is correct, valid structured data so Google understands your business, your posts and your products, this plugin does that and nothing else. It is built with local businesses in Pakistan in mind (provinces, cities, five-digit postal codes, PKR, JazzCash / Easypaisa), but works for any country.
 
@@ -194,26 +189,19 @@ curl -s https://example.com/ | php bin/validate-jsonld.php -
 
 ## FAQ
 
-**Will this give me rich results?**
-Valid markup makes a page eligible; Google decides what to show. Since 2023 Google shows FAQ rich results mainly for well-known government and health sites, but FAQPage markup is still valid and other search engines and AI assistants read it.
+**Will this give me rich results?** Valid markup makes a page eligible; Google decides what to show. Since 2023 Google shows FAQ rich results mainly for well-known government and health sites, but FAQPage markup is still valid and other search engines and AI assistants read it.
 
-**I already use Yoast SEO / Rank Math.**
-Both print their own schema graph. Use their schema or this plugin, not both, or remove one of the graphs with that plugin's filters. Breadcrumbs use their primary category setting when it is there.
+**I already use Yoast SEO / Rank Math.** Both print their own schema graph. Use their schema or this plugin, not both, or remove one of the graphs with that plugin's filters. Breadcrumbs use their primary category setting when it is there.
 
-**WooCommerce already prints Product markup.**
-With "Replace WooCommerce markup" on (the default), WooCommerce's own Product JSON-LD is removed and this plugin's connected Product node is printed instead. Turn it off to keep WooCommerce's.
+**WooCommerce already prints Product markup.** With "Replace WooCommerce markup" on (the default), WooCommerce's own Product JSON-LD is removed and this plugin's connected Product node is printed instead. Turn it off to keep WooCommerce's.
 
-**My city is not in the list.**
-Choose "Other" and type it. The province is not filled in automatically then, so pick it from the province list.
+**My city is not in the list.** Choose "Other" and type it. The province is not filled in automatically then, so pick it from the province list.
 
-**How do I turn the markup off on one page?**
-Tick "No JSON-LD on this page" in the "Schema markup" box on the edit screen.
+**How do I turn the markup off on one page?** Tick "No JSON-LD on this page" in the "Schema markup" box on the edit screen.
 
-**Does it slow my site down?**
-No. One small script element is built from data WordPress already loaded. There are no front-end scripts or external requests, and the only stylesheet is a few lines of CSS for the FAQ block.
+**Does it slow my site down?** No. One small script element is built from data WordPress already loaded. There are no front-end scripts or external requests, and the only stylesheet is a few lines of CSS for the FAQ block.
 
-**Does it work on multisite?**
-Yes. Settings are per site and uninstalling removes them from every site.
+**Does it work on multisite?** Yes. Settings are per site and uninstalling removes them from every site.
 
 ## Development
 
