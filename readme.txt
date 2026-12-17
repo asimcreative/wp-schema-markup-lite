@@ -8,7 +8,7 @@ Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Lightweight JSON-LD schema markup: Organization or LocalBusiness with Pakistani address fields, WebSite search, Article, breadcrumbs, FAQ block, Product.
+JSON-LD schema markup: Organization or LocalBusiness with Pakistani address fields, WebSite search, Article, breadcrumbs, FAQ block and Product.
 
 == Description ==
 
@@ -45,21 +45,37 @@ No external requests, no tracking, no cookies.
 
 == Frequently Asked Questions ==
 
+= Is WP Schema Markup Lite free? =
+
+Yes. It is free, open-source software licensed GPL-2.0-or-later.
+
 = Will this give me rich results? =
 
-Valid markup makes pages eligible; Google decides what to show. FAQ rich results are now shown mainly for government and health sites, but the markup stays valid.
+Valid markup makes a page eligible; Google decides what to show. Since 2023 Google shows FAQ rich results mainly for well-known government and health sites, but FAQPage markup is still valid and other search engines and AI assistants read it.
 
-= I already use an SEO plugin that prints schema. =
+= Can I use it with Yoast SEO or Rank Math? =
 
-Use one of the two schema outputs, not both.
+Yes, but use only one schema output. Both print their own schema graph, so turn off their schema or this plugin, or remove one of the graphs with that plugin's filters. Breadcrumbs use their primary category setting when it is there.
 
-= WooCommerce already prints Product markup. =
+= What about the Product markup WooCommerce already prints? =
 
-By default this plugin removes it and prints one connected Product node instead. You can turn that off.
+With "Replace WooCommerce markup" on (the default), WooCommerce's own Product JSON-LD is removed and this plugin's connected Product node is printed instead. Turn it off to keep WooCommerce's.
+
+= What if my city is not in the list? =
+
+Choose "Other" and type it. The province is not filled in automatically then, so pick it from the province list.
 
 = How do I turn the markup off on one page? =
 
-Tick "No JSON-LD on this page" in the Schema markup box on the edit screen.
+Tick "No JSON-LD on this page" in the "Schema markup" box on the edit screen.
+
+= Does it slow my site down? =
+
+No. One small script element is built from data WordPress already loaded. There are no front-end scripts or external requests, and the only stylesheet is a few lines of CSS for the FAQ block.
+
+= Does it work on multisite? =
+
+Yes. Settings are per site and uninstalling removes them from every site.
 
 == Changelog ==
 
