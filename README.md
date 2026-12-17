@@ -2,11 +2,11 @@
 
 Lightweight JSON-LD structured data for WordPress: Organization or LocalBusiness (with Pakistani address fields), WebSite with a sitelinks search box, Article / BlogPosting, BreadcrumbList, an FAQ block and WooCommerce Product, printed as one connected `@graph`. No page builder, no external requests, no upsells.
 
+[![CI](https://github.com/asimcreative/wp-schema-markup-lite/actions/workflows/ci.yml/badge.svg)](https://github.com/asimcreative/wp-schema-markup-lite/actions/workflows/ci.yml)
 [![License: GPL v2 or later](https://img.shields.io/badge/license-GPL--2.0--or--later-blue.svg)](LICENSE)
 [![PHP 7.4+](https://img.shields.io/badge/PHP-7.4%2B-777bb4.svg)](https://www.php.net/)
 [![WordPress 6.6+](https://img.shields.io/badge/WordPress-6.6%2B-21759b.svg)](https://wordpress.org/)
 [![WooCommerce HPOS compatible](https://img.shields.io/badge/WooCommerce-HPOS%20compatible-7f54b3.svg)](https://woocommerce.com/)
-[![Tests: PHPUnit](https://img.shields.io/badge/tests-PHPUnit-informational.svg)](tests/Unit)
 [![Coding standard: WPCS](https://img.shields.io/badge/code%20style-WPCS-green.svg)](phpcs.xml.dist)
 
 Full SEO suites add schema as one feature among hundreds. If all you want is correct, valid structured data so Google understands your business, your posts and your products, this plugin does that and nothing else. It is built with local businesses in Pakistan in mind (provinces, cities, five-digit postal codes, PKR, JazzCash / Easypaisa), but works for any country.
