@@ -50,6 +50,19 @@ final class OpeningHoursTest extends TestCase {
 		$this->assertSame( '02:00', $spec['closes'] );
 	}
 
+	public function test_en_and_em_dashes_work_in_days_and_hours() {
+		$expected = array(
+			'@type'     => 'OpeningHoursSpecification',
+			'dayOfWeek' => array( 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday' ),
+			'opens'     => '09:00',
+			'closes'    => '17:00',
+		);
+		$this->assertSame( $expected, OpeningHours::parse_line( "Mon\u{2013}Fri 09:00\u{2013}17:00" ) );
+		$this->assertSame( $expected, OpeningHours::parse_line( "Monday \u{2013} Friday 9 am \u{2013} 5 pm" ) );
+		$this->assertSame( $expected, OpeningHours::parse_line( "Mon\u{2014}Fri 9\u{2014}5pm" ) );
+		$this->assertSame( $expected, OpeningHours::parse_line( "Mon\u{2212}Fri 9am\u{2212}5pm" ) );
+	}
+
 	public function test_split_shifts_become_separate_rules() {
 		$specs = OpeningHours::parse( "Fri 09:00-12:30\nFri 14:30-18:00\n\n" );
 		$this->assertCount( 2, $specs );

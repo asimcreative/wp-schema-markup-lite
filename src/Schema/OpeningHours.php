@@ -79,7 +79,8 @@ final class OpeningHours {
 	 * @return array<string, mixed>|null Null when the line is not understood.
 	 */
 	public static function parse_line( $line ) {
-		$line = trim( (string) $line );
+		// En dash, em dash and minus sign, as word processors and many websites write ranges.
+		$line = trim( str_replace( array( "\u{2013}", "\u{2014}", "\u{2212}" ), '-', (string) $line ) );
 		if ( ! preg_match( '/^(?<days>[A-Za-z][A-Za-z ,\-]*?)\s+(?<hours>(?:\d|noon|midnight).*)$/i', $line, $m ) ) {
 			return null;
 		}
