@@ -2,6 +2,12 @@
 
 All notable changes to this project are documented in this file. The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project follows [Semantic Versioning](https://semver.org/).
 
+## Unreleased
+
+### Fixed
+
+- Opening hours written with an en dash, em dash or minus sign between days (`Mon–Fri 09:00–17:00`, `Monday – Friday 9 am – 5 pm`) were not understood and were removed when the settings were saved; only the hours accepted an en dash. Those dashes are now read as `-` in both days and hours.
+
 ## 1.0.1 - 2026-12-16
 
 ### Security
