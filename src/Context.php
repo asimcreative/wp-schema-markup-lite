@@ -247,13 +247,14 @@ final class Context {
 	}
 
 	/**
-	 * FAQ pairs from the post's FAQ blocks.
+	 * FAQ pairs from the post's FAQ blocks. None while the visitor has not
+	 * entered the password of a protected post.
 	 *
 	 * @param WP_Post $post Post.
 	 * @return array<int, array{question: string, answer: string}>
 	 */
 	private static function faq( WP_Post $post ) {
-		if ( ! has_block( Faq::BLOCK, $post ) ) {
+		if ( post_password_required( $post ) || ! has_block( Faq::BLOCK, $post ) ) {
 			return array();
 		}
 		return Faq::pairs_from_blocks( parse_blocks( $post->post_content ) );

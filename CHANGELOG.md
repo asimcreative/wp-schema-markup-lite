@@ -4,6 +4,10 @@ All notable changes to this project are documented in this file. The format is b
 
 ## Unreleased
 
+### Security
+
+- Password-protected posts and products: the questions and answers of FAQ blocks, and a product's description, price and images, were printed in the JSON-LD before the visitor entered the password. They are now left out until the password is entered; the page title and breadcrumbs stay, as WordPress shows those anyway.
+
 ### Fixed
 
 - Opening hours written with an en dash, em dash or minus sign between days (`Mon–Fri 09:00–17:00`, `Monday – Friday 9 am – 5 pm`) were not understood and were removed when the settings were saved; only the hours accepted an en dash. Those dashes are now read as `-` in both days and hours.
