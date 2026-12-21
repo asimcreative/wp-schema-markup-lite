@@ -53,6 +53,11 @@ final class WooCommerce {
 		if ( empty( $settings['product'] ) || ! function_exists( 'wc_get_product' ) || ! is_singular( 'product' ) ) {
 			return $context;
 		}
+		if ( post_password_required( get_queried_object_id() ) ) {
+			// Price, description and images are hidden behind the password form.
+			$context['article'] = array();
+			return $context;
+		}
 		$product = wc_get_product( get_queried_object_id() );
 		if ( $product instanceof \WC_Product ) {
 			$context['product'] = self::product_data( $product, (string) $settings['product_brand'] );
