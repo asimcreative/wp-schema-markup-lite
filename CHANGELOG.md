@@ -10,6 +10,7 @@ All notable changes to this project are documented in this file. The format is b
 
 ### Fixed
 
+- WooCommerce products: `priceValidUntil` was the sale end date in UTC, which is a day late for stores west of Greenwich (a sale that ends on 31 January in New York was marked valid until 1 February) and a day early for sales that end at midnight in Pakistan. It now uses the store's time zone.
 - Opening hours written with an en dash, em dash or minus sign between days (`Mon–Fri 09:00–17:00`, `Monday – Friday 9 am – 5 pm`) were not understood and were removed when the settings were saved; only the hours accepted an en dash. Those dashes are now read as `-` in both days and hours.
 
 ## 1.0.1 - 2026-12-16
