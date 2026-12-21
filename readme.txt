@@ -4,7 +4,7 @@ Tags: schema, json-ld, structured data, local business, faq
 Requires at least: 6.6
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.1
+Stable tag: 1.0.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -79,6 +79,11 @@ Yes. Settings are per site and uninstalling removes them from every site.
 
 == Changelog ==
 
+= 1.0.2 =
+* Security: FAQ answers and product details on password-protected posts and products are no longer printed in the JSON-LD before the password is entered.
+* Fixed: the sale end date of a product uses the store's time zone.
+* Fixed: opening hours written with an en dash or em dash are understood.
+
 = 1.0.1 =
 * The bin/validate-jsonld.php developer tool now checks that it runs from the command line before it loads or prints anything.
 
@@ -86,6 +91,9 @@ Yes. Settings are per site and uninstalling removes them from every site.
 * Initial release.
 
 == Upgrade Notice ==
+
+= 1.0.2 =
+Keeps password-protected FAQ answers and product details out of the JSON-LD.
 
 = 1.0.0 =
 Initial release.
