@@ -25,6 +25,15 @@ class WC_Product {
 	}
 }
 
+/**
+ * Like the real class: date() formats in the store's time zone.
+ */
+class WC_DateTime extends DateTime {
+	public function date( $format ) {
+		return $this->format( $format );
+	}
+}
+
 function post_password_required( $post = null ) {
 	return ! empty( $GLOBALS['wpsml_test_locked'] );
 }

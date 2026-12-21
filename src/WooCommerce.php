@@ -111,7 +111,8 @@ final class WooCommerce {
 
 		$sale_end = $product->get_date_on_sale_to();
 		if ( $sale_end && $product->is_on_sale() ) {
-			$data['price_valid_until'] = $sale_end->getTimestamp();
+			// The day in the store's time zone; a timestamp would be read as UTC and can be a day off.
+			$data['price_valid_until'] = $sale_end->date( 'Y-m-d' );
 		}
 
 		/**
